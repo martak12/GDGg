@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lalibela Ethiopia</title>
+    <style>
+      body {
+        background-color: transparent;
+      }
+      h1 {
+        color: #885df1;
+        text-decoration: underline;
+        text-align: center;
+        font-style: oblique;
+        font-size: 60px;
+        height: 40px;
+        background: linear-gradient(0deg, red, yellow, green);
+      }
+
+      h2 {
+        text-align: center;
+        color: hsl(0, 59%, 41%);
+        font-size: 50px;
+        height: 30px;
+      }
+      img {
+        display: block;
+        margin: auto;
+        position: relative;
+        z-index: 1;
+        transition: transform 0.3s ease;
+      }
+
+      p {
+        color: rgb(21, 44, 104);
+        font-style: inherit;
+        font-size: larger;
+      }
+      .marta {
+        color: brown;
+        font-weight: bold;
+      }
+      button {
+        color: yellow;
+        display: block;
+        margin: 0 auto;
+        background-color: #885df1;
+        font-size: 30px;
+        font-family: Impact;
+        box-shadow: chocolate 6px 6px;
+        transition: all ease-in-out;
+        border-color: brown;
+        border-radius: 40px;
+        padding: 10px 50px;
+        cursor: progress;
+      }
+      button:hover {
+        color: #885df1;
+        background: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <h1><strong> Churches of lalibela </strong></h1>
+    <h2><em>The holiest city in Africa</em></h2>
+    <img
+      src=" https://images.squarespace-cdn.com/content/v1/581aae8fd482e9494baaaf15/d1f97cb0-11ae-4427-b6a9-121e456d4b89/Lalibela_sm-296.jpg"
+      width="240"
+    />
+    <p>
+      The Rock-Hewn Churches of Lalibela, Ethiopia, are a UNESCO World Heritage
+      site and a testament to the ingenuity of the Zagwe dynasty, who carved
+      them out of solid rock in the 12th and 13th centuries. <br />The tiny
+      village of Lalibela in Ethiopia is home to eleven mysterious churches,
+      ancient holy sites for Coptic Christians.
+    </p>
+    <span class="marta"> location of lalibela </span>
+    <a
+      href=" https://www.researchgate.net/figure/Location-of-Lalibela-and-contour-map-superimposed-on-aerial-photograph-of-the-area-of-the_fig1_249547887 "
+      target="_blank"
+    >
+      HERE</a
+    >
+    <div>
+      <button>visit lalibela now ✈</button>
+      <hr />
+      <p>
+        This page built by <em> Marta Kefale</em> <br />
+        <a
+          href=" ttps://www.linkedin.com/in/marta-kefale-39046b334?utm_source=share&utm_campaign  "
+          target="_blank"
+        >
+          contact me
+        </a>
+      </p>
+    </div>
+    <script>
+      function forButton() {
+        let heading = document.querySelector("h1");
+        let fullName = prompt(" what is your full name?");
+        alert("fullName");
+        let country = prompt("where are you from?");
+        alert("country");
+        if (country === "Ethiopia") {
+          alert("you can visit freely");
+        } else {
+          alert("you may pay some money");
+        }
+        let This = prompt(" have you visited lalibela before?");
+        if (This === "yes") {
+          heading.innerHTML = "😊 Wellcome back" + " " + fullName;
+        } else {
+          heading.innerHTML = "😊 Wellcome " + " " + fullName;
+        }
+      }
+      let contactButton = document.querySelector("button");
+      contactButton.addEventListener("click", forButton);
+    </script>
+  </body>
+</html>
